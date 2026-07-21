@@ -1,0 +1,25 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.nitro
+.tanstack
+.wrangler
+.output
+.vinxi
+__unconfig*
+todos.json
+
+# Local design and deployment evidence
+/.cta.json
+/design-*.png
+/design-audit.md
+/design-qa.md
+/deployment-qa.png
+/deployment.md

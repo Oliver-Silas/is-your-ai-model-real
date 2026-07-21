@@ -1,0 +1,25 @@
+# REALMODEL
+
+> REALMODEL is an SSR-rendered web tool that compares an AI text endpoint with 176 published behavioral fingerprints.
+
+Canonical URL: https://isyouraimodelreal.com/
+Language: English
+Last updated: 2026-07-21
+
+## Primary content
+
+- [Model verification tool](https://isyouraimodelreal.com/): Submit a public HTTPS endpoint, a temporary API key, a claimed reference model, and optionally a provider-specific model ID.
+- [Method](https://isyouraimodelreal.com/#method): Twelve short probes are normalized and compared with reference output distributions.
+- [Evidence](https://isyouraimodelreal.com/#evidence): Reports show candidate fingerprints, claimed-model rank, observations, and limitations.
+- [About](https://isyouraimodelreal.com/about): Product scope, source data, independence, and evidence limitations.
+- [Contact](https://isyouraimodelreal.com/contact): Product, methodology, privacy, and security contact guidance.
+- [Privacy](https://isyouraimodelreal.com/privacy): API key lifecycle, storage boundaries, and upstream provider disclosure.
+- [Terms](https://isyouraimodelreal.com/terms): Authorized use, provider costs, experimental results, and availability.
+
+## Primary source
+
+- [Behavioral fingerprint dataset](https://doi.org/10.5281/zenodo.21278557): Tomáš Bruckner, 2026, CC BY 4.0.
+
+## Important limitation
+
+Behavioral similarity is statistical evidence, not cryptographic proof of model identity. Provider routing, system prompts, quantization, fine-tuning, safety layers, and sampling controls can change observed behavior.

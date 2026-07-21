@@ -1,0 +1,40 @@
+<!--
+[INPUT]: 依赖父页面 referrer、Logiavox 收集端点与经 SHA-384 SRI 固定的公开统计脚本
+[OUTPUT]: 仅上报移除 query/hash 的父页面 URL、屏幕与语言等页面访问数据
+[POS]: public 的无同源 sandbox 分析边界，第三方脚本无法读取父页面 DOM、API Key 或存储
+[PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Analytics frame</title>
+  </head>
+  <body>
+    <script>
+      window.realmodelAnalyticsPayload = function (_type, payload) {
+        if (!document.referrer) return false
+
+        const page = new URL(document.referrer)
+        return {
+          ...payload,
+          hostname: page.hostname,
+          url: `${page.origin}${page.pathname}`,
+          referrer: '',
+          title: '',
+        }
+      }
+    </script>
+    <script
+      defer
+      src="https://u.logiavox.net/stats.js"
+      data-website-id="eaf8dc73-8b84-45a0-a192-5a89a44f0678"
+      data-before-send="realmodelAnalyticsPayload"
+      data-exclude-search="true"
+      data-exclude-hash="true"
+      integrity="sha384-69sCc+u6uh7f2bePMTHXWCyYhATL1/b/njWXAx3z9uZsoSHSaBQUpixBqBVXWeKJ"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
