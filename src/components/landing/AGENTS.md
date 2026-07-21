@@ -1,14 +1,14 @@
 # landing/
 
-> L2 | 父级: ../AGENTS.md
+> L2 | Parent: ../AGENTS.md
 
-成员清单
-site-header.tsx: 以品牌指纹图标提供紧凑锚点导航、GitHub 开源仓库入口、直达测试入口与 Zenodo 数据集来源，移动端保持单行可扫描。
-hero-intro.tsx: 呈现首屏问句、定位文案与可跳转到数据集的 176 指纹事实入口。
-evidence-section.tsx: 用三列无卡片证据说明模型标签与行为指纹的差异。
-method-section.tsx: 解释连接、探针、比较、报告四步数据流。
-dataset-section.tsx: 展示公开数据集指标、来源、许可与实验边界。
-faq-section.tsx: 提供 SEO 可抓取的常见问题与原生折叠交互。
-site-footer.tsx: 以单层分隔线收束作者 X 署名、GitHub 开源仓库、独立信任页面与数据集来源，避免大段政策正文挤占首页工具叙事。
+Member inventory
+dataset-section.tsx: Presents public dataset metrics, source, license, and experimental boundaries.
+evidence-section.tsx: Uses a card-free three-column explanation to distinguish model labels from behavioral fingerprints.
+faq-section.tsx: Provides crawlable FAQ content with native disclosure interactions.
+hero-intro.tsx: Presents the primary question, positioning copy, and a linkable 176-fingerprint dataset fact.
+method-section.tsx: Explains the connect, probe, compare, and report data flow.
+site-footer.tsx: Closes the page with one divider, creator X attribution, GitHub repository, standalone trust pages, and dataset source without moving policy prose into the tool narrative.
+site-header.tsx: Provides compact anchor navigation, the fingerprint brand icon, GitHub repository, test shortcut, and Zenodo source while remaining scannable on mobile.
 
 [PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md

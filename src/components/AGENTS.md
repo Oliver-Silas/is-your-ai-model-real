@@ -1,10 +1,10 @@
 # components/
 
-> L2 | 父级: ../AGENTS.md
+> L2 | Parent: ../AGENTS.md
 
-成员清单
-landing/: 面向访客的首页叙事与转化区块。
-legal/: About、Contact、Privacy 与 Terms 的共享 SSR 信息页布局。
-verification/: 评测输入、运行状态与证据报告组件。
+Member inventory
+landing/: Visitor-facing homepage narrative and conversion sections.
+legal/: Shared SSR information-page layout for About, Contact, Privacy, and Terms.
+verification/: Verification inputs, runtime state, evidence report, and sharing controls.
 
 [PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md
