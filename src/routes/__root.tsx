@@ -151,9 +151,17 @@ function RootDocument({ children }: { children: React.ReactNode }) {
         {children}
         <iframe
           aria-hidden="true"
-          hidden
           sandbox="allow-scripts"
           src="/analytics-frame.html"
+          style={{
+            position: 'absolute',
+            width: 1,
+            height: 1,
+            border: 0,
+            opacity: 0,
+            pointerEvents: 'none',
+          }}
+          tabIndex={-1}
           title=""
         />
         <Scripts />
